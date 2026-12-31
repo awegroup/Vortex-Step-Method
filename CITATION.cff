@@ -10,9 +10,9 @@ authors:
 title: "VortexStepMethod"
 keywords:
   - "Airborne Wind Energy"
-version: "0.1.0"
-doi: "10.1111/11111"
-date-released: "2023-01-01"
+version: "2.3.0"
+doi: "10.5281/zenodo.23948335"
+date-released: "2026-11-04"
 license: "MIT"
 url: "https://github.com/awegroup/Vortex-Step-Method"
 references:
